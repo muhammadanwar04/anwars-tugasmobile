@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Intent Theory</string>
+
+    <!-- tombol -->
+    <string name="btn_pindah">Pindah Activity</string>
+    <string name="btn_pindah_data">Pindah Activity dengan Data</string>
+    <string name="move_with_object">Pindah Activity dengan Object</string>
+
+    <!-- move -->
+    <string name="text_default_move">Ini MoveActivity</string>
+</resources>
